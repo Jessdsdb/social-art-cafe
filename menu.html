@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notre Carte · Social Art Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="Logo_Social_Art_Cafe_.png" alt="Social Art Café" class="nav-logo-img" />
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="offres.html">Offres</a></li>
+        <li><a href="menu.html">Carte</a></li>
+        <li><a href="rencontres.html">Rencontres</a></li>
+        <li><a href="avis.html">Avis</a></li>
+        <li><a href="reservation.html" class="nav-cta">Réserver</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MENU SECTION -->
+  <section class="menu-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Saveurs</div>
+        <h2 class="section-title">Notre <em>Carte</em></h2>
+        <p class="section-subtitle">Boissons artisanales et gourmandises créatives pour tous les moments.</p>
+      </div>
+
+      <!-- Menu Tabs -->
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-panel="cafes">Cafés</button>
+        <button class="menu-tab" data-panel="lattes">Café & Lait</button>
+        <button class="menu-tab" data-panel="softs">Softs</button>
+        <button class="menu-tab" data-panel="cocktails">Cocktails</button>
+        <button class="menu-tab" data-panel="gateau">Gâteaux</button>
+      </div>
+
+      <!-- Cafés Panel -->
+      <div class="menu-panel active" id="cafes">
+        <div class="menu-grid reveal">
+          <div class="menu-item">
+            <div class="menu-name">Espresso</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">2,80 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Café Crème</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">3,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Americano</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">3,20 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Long Black</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">3,40 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Macchiato</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">3,60 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Régaletto</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,20 €</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lattes Panel -->
+      <div class="menu-panel" id="lattes">
+        <div class="menu-grid reveal">
+          <div class="menu-item">
+            <div class="menu-name">Latte Classique</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Cappuccino</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Flat White</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,70 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Latte Caramel</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,20 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Latte Vanille</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,20 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Mocha</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,50 €</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Softs Panel -->
+      <div class="menu-panel" id="softs">
+        <div class="menu-grid reveal">
+          <div class="menu-item">
+            <div class="menu-name">Jus Frais Orange</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,00 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Limonade Artisanale</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Thé Chaud</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">3,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Thé Glacé Citron</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,20 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Smoothie Betterave</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Lait d'Or</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,00 €</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cocktails Panel -->
+      <div class="menu-panel" id="cocktails">
+        <div class="menu-grid reveal">
+          <div class="menu-item">
+            <div class="menu-name">Mojito Social</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">8,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Mule Créative</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">8,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Margarita Artist</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">9,00 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Daïquiri Doré</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">8,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Bitter Sunset</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">9,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Cosmopolite</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">9,00 €</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gâteaux Panel -->
+      <div class="menu-panel" id="gateau">
+        <div class="menu-grid reveal">
+          <div class="menu-item">
+            <div class="menu-name">Brownie Chocolat</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">4,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Croissant Beurre</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">3,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Tarte aux Fruits</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,00 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Nude Cake Vanilla</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">6,50 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Matcha Cheesecake</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">6,00 €</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-name">Éclair Pistache</div>
+            <div class="menu-dots"></div>
+            <div class="menu-price">5,50 €</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <img src="Logo_Social_Art_Cafe_.png" alt="Social Art Café" class="footer-logo" />
+            <p>Un lieu de vie créatif à Paris où l'art, la convivialité et les vraies rencontres se mêlent naturellement.</p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="TikTok">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V9.37a8.16 8.16 0 0 0 4.77 1.52V7.44a4.85 4.85 0 0 1-1.01-.75z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="ateliers.html">Ateliers</a></li>
+              <li><a href="offres.html">Offres</a></li>
+              <li><a href="menu.html">Carte</a></li>
+              <li><a href="rencontres.html">Rencontres</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nous trouver</h4>
+            <address>
+              <p>📍 12 Rue des Artistes<br/>75014 Paris</p>
+              <p>🕐 Lun-Ven : 9h-23h<br/>Sam-Dim : 10h-00h</p>
+              <p>✉️ contact@socialartcafe.fr</p>
+            </address>
+          </div>
+
+          <div class="footer-col">
+            <h4>Accès rapide</h4>
+            <ul>
+              <li><a href="reservation.html">→ Réserver un atelier</a></li>
+              <li><a href="rencontres.html">→ Questionnaire matching</a></li>
+              <li><a href="avis.html">→ Lire les avis</a></li>
+            </ul>
+            <div class="footer-eco">
+              <span>🌿 Éco-responsable</span>
+              <p>Produits locaux · Fait maison · Matériaux naturels</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Social Art Café · Tous droits réservés · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+        <p class="footer-maquette">Site réalisé dans le cadre d'un projet étudiant · maquette non commerciale</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Retour en haut">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

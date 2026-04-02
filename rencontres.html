@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rencontres · Social Art Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="Logo_Social_Art_Cafe_.png" alt="Social Art Café" class="nav-logo-img" />
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="offres.html">Offres</a></li>
+        <li><a href="menu.html">Carte</a></li>
+        <li><a href="rencontres.html">Rencontres</a></li>
+        <li><a href="avis.html">Avis</a></li>
+        <li><a href="reservation.html" class="nav-cta">Réserver</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- RENCONTRES SECTION -->
+  <section class="rencontres" id="rencontres">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Connexions</div>
+        <h2 class="section-title">Faire des <em>Vraies Rencontres</em></h2>
+        <p class="section-subtitle">Matching par affinités pour des connexions humaines et authentiques.</p>
+      </div>
+
+      <!-- Rencontres Grid -->
+      <div class="rencontres-grid reveal">
+        
+        <!-- Card 1: Amitié -->
+        <div class="rencontre-card">
+          <div class="rencontre-card-bg amitie-bg"></div>
+          <div class="rencontre-card-content">
+            <span class="rencontre-emoji">👫</span>
+            <h3>Amitié</h3>
+            <p>Trouvez vos nouvelles meilleures amies et amis partageant vos passions créatives et vos valeurs.</p>
+            <a href="reservation.html" class="rencontre-cta">Explorer</a>
+          </div>
+        </div>
+
+        <!-- Card 2: Rencontre Amoureuse -->
+        <div class="rencontre-card">
+          <div class="rencontre-card-bg amour-bg"></div>
+          <div class="rencontre-card-content">
+            <span class="rencontre-emoji">💕</span>
+            <h3>Rencontre Amoureuse</h3>
+            <p>Des connexions sincères pour peut-être bien plus qu'une amitié, dans une ambiance authentique.</p>
+            <a href="reservation.html" class="rencontre-cta">Explorer</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Matching Explainer -->
+      <div class="matching-explainer reveal">
+        
+        <div class="explainer-step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <h4>Complétez votre profil</h4>
+            <p>Partagez vos passions, votre humeur et ce que vous recherchez vraiment.</p>
+          </div>
+        </div>
+
+        <div class="explainer-arrow">→</div>
+
+        <div class="explainer-step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <h4>Découvrez vos matchs</h4>
+            <p>Notre système trouve vos compatibilités pour votre prochain atelier.</p>
+          </div>
+        </div>
+
+        <div class="explainer-arrow">→</div>
+
+        <div class="explainer-step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <h4>Créez ensemble</h4>
+            <p>Vous vous rencontrez pendant un atelier dans une ambiance naturelle et créative.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA Section -->
+      <div class="rencontres-cta reveal">
+        <h3>Prêt à faire une vraie rencontre ?</h3>
+        <p>Rejoignez notre communauté et laissez la magie opérer.</p>
+        <div class="cta-buttons">
+          <a href="reservation.html" class="btn btn-primary">Je veux rencontrer</a>
+          <a href="offres.html" class="btn btn-outline">En savoir plus</a>
+        </div>
+        <p class="rencontres-reassurance">✓ Matching gratuit · ✓ Accueil bienveillant · ✓ Rencontres authentiques</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MATCHING QUESTIONNAIRE SECTION -->
+  <section class="matching" id="matching">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Profil</div>
+        <h2 class="section-title">Questionnaire de <em>Matching</em></h2>
+        <p class="section-subtitle">Aidez-nous à mieux vous connaître pour des rencontres vraies.</p>
+      </div>
+
+      <div class="matching-wrapper reveal">
+
+        <!-- Progress Bar -->
+        <div class="matching-progress">
+          <div class="progress-fill" id="matchingProgress"></div>
+        </div>
+        <p id="matchingStepLabel">Étape 1 / 5</p>
+
+        <!-- Step 1: Qui êtes-vous ? -->
+        <div class="matching-step active" id="step1">
+          <h3 class="step-title">👤 Qui êtes-vous ?</h3>
+          
+          <div class="form-group">
+            <label for="mPrenom">Votre prénom *</label>
+            <input type="text" id="mPrenom" name="prenom" placeholder="Votre prénom" required />
+          </div>
+
+          <div class="form-group">
+            <label for="mAge">Votre âge *</label>
+            <input type="number" id="mAge" name="age" placeholder="18" min="18" max="120" required />
+          </div>
+
+          <div class="form-group">
+            <label for="mVille">Votre ville</label>
+            <input type="text" id="mVille" name="ville" placeholder="Paris" />
+          </div>
+
+          <div class="form-group">
+            <label>Quel type de rencontre recherchez-vous ? *</label>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="mObjectif" value="amis" required />
+                <span>👫 Amitié - Trouver de nouveaux amis</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="mObjectif" value="dating" />
+                <span>💕 Rencontre amoureuse</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="mObjectif" value="decouvrir" />
+                <span>🤝 Rejoindre une communauté créative</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <button type="button" class="btn btn-primary" onclick="nextStep(1)">Continuer →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Vos passions -->
+        <div class="matching-step" id="step2">
+          <h3 class="step-title">🎨 Vos Passions Créatives</h3>
+          
+          <p class="step-description">Cochez vos domaines d'intérêt (plusieurs choix possibles)</p>
+          
+          <div class="checkbox-grid">
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="art" />
+              <span>🎭 Peinture & Dessin</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="poterie" />
+              <span>🏺 Céramique & Poterie</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="diy" />
+              <span>🛠️ DIY & Création</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="theatre" />
+              <span>🎪 Théâtre & Improv</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="musique" />
+              <span>🎵 Musique & Sons</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="photo" />
+              <span>📸 Photographie</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="design" />
+              <span>✏️ Design & Typographie</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mInterets" value="ecriture" />
+              <span>✍️ Écriture & Poésie</span>
+            </label>
+          </div>
+
+          <div class="step-nav">
+            <button type="button" class="btn btn-outline" onclick="prevStep(2)">← Retour</button>
+            <button type="button" class="btn btn-primary" onclick="nextStep(2)">Continuer →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Vos valeurs -->
+        <div class="matching-step" id="step3">
+          <h3 class="step-title">💡 Ce Qui Vous Définit</h3>
+          
+          <p class="step-description">Sélectionnez les 3 valeurs les plus importantes pour vous</p>
+          
+          <div class="checkbox-grid">
+            <label class="checkbox-option">
+              <input type="checkbox" name="mValeurs" value="authenticite" />
+              <span>✨ Authenticité</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mValeurs" value="respect" />
+              <span>🤗 Respect & Bienveillance</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mValeurs" value="aventure" />
+              <span>🚀 Aventure & Nouveauté</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mValeurs" value="sante" />
+              <span>🌿 Bien-être & Santé</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mValeurs" value="stabilite" />
+              <span>⚖️ Stabilité & Confiance</span>
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox" name="mValeurs" value="liberte" />
+              <span>🦋 Liberté & Indépendance</span>
+            </label>
+          </div>
+
+          <div class="step-nav">
+            <button type="button" class="btn btn-outline" onclick="prevStep(3)">← Retour</button>
+            <button type="button" class="btn btn-primary" onclick="nextStep(3)">Continuer →</button>
+          </div>
+        </div>
+
+        <!-- Step 4: Vibe & Fréquence -->
+        <div class="matching-step" id="step4">
+          <h3 class="step-title">🎯 Votre Vibe Créative</h3>
+          
+          <div class="form-group">
+            <label for="mVibe">Comment te décrirais-tu ? *</label>
+            <select id="mVibe" name="vibe" required>
+              <option value="">Sélectionnez une vibe...</option>
+              <option value="calme">🧘 Calme & Zen</option>
+              <option value="energique">⚡ Énergique & Dynamique</option>
+              <option value="creatif">🎨 Créatif & Expérimental</option>
+              <option value="social">🤝 Social & Connecté</option>
+              <option value="aventurier">🚀 Aventurier & Curieux</option>
+              <option value="artiste">🎭 Artiste & Rêveur</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>À quelle fréquence aimerais-tu venir ? *</label>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="mRythme" value="occasional" required />
+                <span>🌙 Occasionnellement (quelques fois par mois)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="mRythme" value="regular" />
+                <span>📅 Régulièrement (une fois par semaine)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="mRythme" value="intensive" />
+                <span>🔥 Intensivement (plusieurs fois par semaine)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mDimanche">T'es dispo le dimanche ? *</label>
+            <select id="mDimanche" name="dimanche" required>
+              <option value="">Sélectionnez...</option>
+              <option value="oui">✅ Oui ! Même le dimanche c'est cool</option>
+              <option value="non">❌ Non, juste en semaine</option>
+              <option value="parfois">🤔 Parfois, selon les semaines</option>
+            </select>
+          </div>
+
+          <div class="step-nav">
+            <button type="button" class="btn btn-outline" onclick="prevStep(4)">← Retour</button>
+            <button type="button" class="btn btn-primary" onclick="nextStep(4)">Continuer →</button>
+          </div>
+        </div>
+
+        <!-- Step 5: Dernière touche -->
+        <div class="matching-step" id="step5">
+          <h3 class="step-title">🌟 Dernières Infos...</h3>
+          
+          <div class="form-group">
+            <label for="email">Votre email *</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="charCount" class="char-count"><span id="charCount">0</span>/200</label>
+            <textarea 
+              id="mBio" 
+              name="bio" 
+              placeholder="Un petit truc sur toi... tes rêves, ton style, ce qui te fait vibrer..."
+              maxlength="200"
+              rows="3"
+              onkeyup="document.getElementById('charCount').textContent = this.value.length"
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-option">
+              <input type="checkbox" name="newsletter" />
+              <span>📧 Je veux recevoir les news & bons plans du Social Art Café</span>
+            </label>
+          </div>
+
+          <div class="step-nav">
+            <button type="button" class="btn btn-outline" onclick="prevStep(5)">← Retour</button>
+            <button type="button" class="btn btn-primary" onclick="submitMatching()">Trouver mon Match ✨</button>
+          </div>
+
+          <p class="form-note">Tes données restent confidentielles et sécurisées. Aucun spam. Promis ! 🤐</p>
+        </div>
+
+        <!-- Matching Result -->
+        <div class="matching-result hidden" id="matchingResult">
+          <div class="result-icon">✨</div>
+          <h3>Ton profil a été enregistré !</h3>
+          <p>Nous allons analyser tes préférences et te proposer les meilleures rencontres lors des prochains ateliers.</p>
+          
+          <div class="result-score">
+            <p class="score-label">Ton profil créatif</p>
+            <div class="score-bar-wrapper">
+              <div class="score-bar" id="scoreBar"></div>
+            </div>
+            <p class="score-pct"><span id="scorePct">—</span>% de compatibilité</p>
+          </div>
+
+          <p class="result-phrase" id="resultPhrase"></p>
+          
+          <p class="result-info">Un email de confirmation a été envoyé à <strong id="resultEmail"></strong></p>
+          
+          <div class="result-actions">
+            <a href="reservation.html" class="btn btn-primary">Réserver un atelier</a>
+            <a href="offres.html" class="btn btn-outline">Voir nos offres</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <img src="Logo_Social_Art_Cafe_.png" alt="Social Art Café" class="footer-logo" />
+            <p>Un lieu de vie créatif à Paris où l'art, la convivialité et les vraies rencontres se mêlent naturellement.</p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="ateliers.html">Ateliers</a></li>
+              <li><a href="offres.html">Offres</a></li>
+              <li><a href="menu.html">Carte</a></li>
+              <li><a href="rencontres.html">Rencontres</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nous trouver</h4>
+            <address>
+              <p>📍 12 Rue des Artistes<br/>75014 Paris</p>
+              <p>🕐 Lun-Ven : 9h-23h<br/>Sam-Dim : 10h-00h</p>
+              <p>✉️ contact@socialartcafe.fr</p>
+            </address>
+          </div>
+
+          <div class="footer-col">
+            <h4>Accès rapide</h4>
+            <ul>
+              <li><a href="reservation.html">→ Réserver un atelier</a></li>
+              <li><a href="rencontres.html">→ Questionnaire matching</a></li>
+              <li><a href="avis.html">→ Lire les avis</a></li>
+            </ul>
+            <div class="footer-eco">
+              <span>🌿 Éco-responsable</span>
+              <p>Produits locaux · Fait maison · Matériaux naturels</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Social Art Café · Tous droits réservés · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+        <p class="footer-maquette">Site réalisé dans le cadre d'un projet étudiant · maquette non commerciale</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Retour en haut">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

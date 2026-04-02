@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offres · Social Art Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="Logo_Social_Art_Cafe_.png" alt="Social Art Café" class="nav-logo-img" />
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="offres.html">Offres</a></li>
+        <li><a href="menu.html">Carte</a></li>
+        <li><a href="rencontres.html">Rencontres</a></li>
+        <li><a href="avis.html">Avis</a></li>
+        <li><a href="reservation.html" class="nav-cta">Réserver</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- OFFRES SECTION -->
+  <section class="offres">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag light">Formules</div>
+        <h2 class="section-title light">Nos <em>Offres</em></h2>
+        <p class="section-subtitle light">Des expériences à vivre entre amis, en couple ou en famille.</p>
+      </div>
+
+      <div class="offres-grid">
+
+        <!-- Offre 1: Apéro Créatif -->
+        <div class="offre-card reveal">
+          <div class="offre-emoji">🎨</div>
+          <h3>Apéro Créatif</h3>
+          <p>Une heure d'atelier léger accompagnée de boissons et petits pains. Ambiance décontractée et ludique pour briser la glace.</p>
+          <div class="offre-items">
+            <ul>
+              <li>✦ Atelier créatif 1h</li>
+              <li>✦ Boissons incluses</li>
+              <li>✦ Petits pains offerts</li>
+              <li>✦ Groupe jusqu'à 8 pers</li>
+            </ul>
+          </div>
+          <div class="offre-price">
+            <span class="prix">29 €</span>
+            <span class="periode">par personne</span>
+          </div>
+          <a href="reservation.html" class="btn btn-primary">Réserver ce pack</a>
+        </div>
+
+        <!-- Offre 2: Date Expérience (Featured) -->
+        <div class="offre-card offre-featured reveal">
+          <div class="offre-ribbon">Coup de cœur</div>
+          <div class="offre-emoji">💕</div>
+          <h3>Date Expérience</h3>
+          <p>Un moment privilégié en couple : atelier créatif privé, boissons spéciales et ambiance intimiste pour renforcer votre connexion.</p>
+          <div class="offre-items">
+            <ul>
+              <li>✦ Atelier privé 2h</li>
+              <li>✦ Boissons premium</li>
+              <li>✦ Musique douce</li>
+              <li>✦ Pour 2 personnes</li>
+            </ul>
+          </div>
+          <div class="offre-price">
+            <span class="prix">89 €</span>
+            <span class="periode">pour deux</span>
+          </div>
+          <a href="reservation.html" class="btn btn-primary">Réserver ce pack</a>
+        </div>
+
+        <!-- Offre 3: Pack Groupe -->
+        <div class="offre-card reveal">
+          <div class="offre-emoji">👥</div>
+          <h3>Pack Groupe</h3>
+          <p>L'alliance parfaite : ateliers en groupe, menu partagé et rencontres animées. Idéal pour les événements d'entreprise et célébrations.</p>
+          <div class="offre-items">
+            <ul>
+              <li>✦ Atelier adapté à votre groupe</li>
+              <li>✦ Menu partagé 15 € par pers</li>
+              <li>✦ Animations incluses</li>
+              <li>✦ À partir de 10 personnes</li>
+            </ul>
+          </div>
+          <div class="offre-price">
+            <span class="prix">45 €</span>
+            <span class="periode">par personne</span>
+          </div>
+          <a href="reservation.html" class="btn btn-primary">Réserver ce pack</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <img src="Logo_Social_Art_Cafe_.png" alt="Social Art Café" class="footer-logo" />
+            <p>Un lieu de vie créatif à Paris où l'art, la convivialité et les vraies rencontres se mêlent naturellement.</p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="ateliers.html">Ateliers</a></li>
+              <li><a href="offres.html">Offres</a></li>
+              <li><a href="menu.html">Carte</a></li>
+              <li><a href="rencontres.html">Rencontres</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nous trouver</h4>
+            <address>
+              <p>📍 12 Rue des Artistes<br/>75014 Paris</p>
+              <p>🕐 Lun-Ven : 9h-23h<br/>Sam-Dim : 10h-00h</p>
+              <p>✉️ contact@socialartcafe.fr</p>
+            </address>
+          </div>
+
+          <div class="footer-col">
+            <h4>Accès rapide</h4>
+            <ul>
+              <li><a href="reservation.html">→ Réserver un atelier</a></li>
+              <li><a href="rencontres.html">→ Questionnaire matching</a></li>
+              <li><a href="avis.html">→ Lire les avis</a></li>
+            </ul>
+            <div class="footer-eco">
+              <span>🌿 Éco-responsable</span>
+              <p>Produits locaux · Matériaux naturels</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Social Art Café · Tous droits réservés · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+        <p class="footer-maquette">Site réalisé dans le cadre d'un projet étudiant · maquette non commerciale</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Retour en haut">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
