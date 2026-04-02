@@ -1090,6 +1090,11 @@ section { padding: 100px 0; }
   text-decoration: underline;
   text-underline-offset: 4px;
   text-transform: uppercase;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
 }
 
 .matching-explainer {
